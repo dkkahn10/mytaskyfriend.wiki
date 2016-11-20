@@ -16,3 +16,5 @@ To do:
     *Github login
     *Task/Github integration
     *Additional React work in Chatroom
+    *React Router
+    *React Redux
