@@ -4,6 +4,7 @@ To do:
 
     *Assign color to task on creation, not just edit
     *Chat messages submitted on "enter" key, not only clicking "Send" button
+    *implement Carrierwave
     *Avatar images for users in chat
     *Timestamp on messages in chat
     *Prevent re-ordering of projects/tasks when editing
