@@ -1,21 +1,46 @@
-Welcome to the mytaskyfriend wiki!
+# **MyTaskyFriend wiki**
+Welcome to the mytaskyfriend wiki page!
 
-To do:
+## To do List
+**Projects & Tasks**
+* Prevent re-ordering of projects/tasks when editing
+* Add owner of projects/tasks and assignee of tasks
+* Add permissions to edit/delete projects/tasks
+* Assign color to task on creation, not just edit
+* Add status boards for tasks
+* Add drag and drop between status boards
+* Add modal popup for task details
+* Add calendar
+ - Add dates for task completion and deadlines
+ - Ability to turn on reminders
+* Add status level for projects/tasks
+ - Complete, Incomplete, High Priority, etc
+* Ability to star/favorite or follow projects
 
-    *Assign color to task on creation, not just edit
-    *Chat messages submitted on "enter" key, not only clicking "Send" button
-    *implement Carrierwave
-    *Avatar images for users in chat
-    *Timestamp on messages in chat
-    *Prevent re-ordering of projects/tasks when editing
-    *Add owner of projects/tasks and assignee of tasks
-    *Add permissions to edit/delete projects/tasks
-    *Add calendar
-    *Add status boards for tasks
-    *Add drag and drop between status boards
-    *Add modal popup for task details
-    *Github login
-    *Task/Github integration
-    *Additional React work in Chatroom
-    *React Router
-    *React Redux
+**Chatroom**
+* *Timestamp on messages in chat* ✅
+* Chat messages submitted on "enter" key, not only clicking "Send" button
+* Make message body required field
+* Functionality to add images, code blocks, emojis, etc in messages
+
+**User**
+* *Github login* ✅
+* Avatar images for users in chat
+* implement Carrierwave  
+* Personal notes, to do lists
+* Personal calendar with reminders
+
+**React**
+* Additional React work in Chatroom
+* React Router
+* React Redux
+
+**Misc**
+* Task/Github integration
+* Custom error messages to show without page refresh
+* Connect to other social media platforms with ability to share items
+
+
+
+
+
