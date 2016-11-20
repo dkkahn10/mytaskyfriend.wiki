@@ -3,6 +3,7 @@ Welcome to the mytaskyfriend wiki!
 To do:
 
     *Avatar images for users in chat
+    *Timestamp on messages in chat
     *Prevent re-ordering of projects/tasks when editing
     *Add owner of projects/tasks and assignee of tasks
     *Add permissions to edit/delete projects/tasks
