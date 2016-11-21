@@ -13,6 +13,7 @@ Welcome to the mytaskyfriend wiki page!
 * Add calendar
  - Add dates for task completion and deadlines
  - Ability to turn on reminders
+ - Checkout https://www.npmjs.com/package/react-add-to-calendar
 * Add status level for projects/tasks
  - Complete, Incomplete, High Priority, etc
 * Ability to star/favorite or follow projects
