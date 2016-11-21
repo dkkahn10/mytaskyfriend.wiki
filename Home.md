@@ -19,7 +19,6 @@ Welcome to the mytaskyfriend wiki page!
 
 **Chatroom**
 * *Timestamp on messages in chat* ✅
-* Chat messages submitted on "enter" key, not only clicking "Send" button
 * Make message body required field
 * Ability to make rooms private/team members only
 * Functionality to add images, code blocks, emojis, etc in messages
