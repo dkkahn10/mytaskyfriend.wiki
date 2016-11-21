@@ -22,6 +22,7 @@ Welcome to the mytaskyfriend wiki page!
 * *Timestamp on messages in chat* ✅
 * Ability to make rooms private/team members only
 * Functionality to add images, code blocks, emojis, etc in messages
+* Set messages panel to fixed height and scroll
 
 **User**
 * *Github login* ✅
@@ -39,6 +40,7 @@ Welcome to the mytaskyfriend wiki page!
 * Task/Github integration
 * Custom error messages to show without page refresh
 * Connect to other social media platforms with ability to share items
+* Index page?
 
 
 
