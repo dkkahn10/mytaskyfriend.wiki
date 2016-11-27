@@ -7,7 +7,7 @@ Welcome to the mytaskyfriend wiki page!
 * Add owner of projects/tasks and assignee of tasks
 * Add permissions to edit/delete projects/tasks
 * Assign color to task on creation, not just edit
-* Add status boards for tasks
+* Add Kanban (status) boards for tasks
 * Add drag and drop between status boards
 * Add modal popup for task details
 * Add calendar
@@ -17,10 +17,12 @@ Welcome to the mytaskyfriend wiki page!
 * Add status level for projects/tasks
  - Complete, Incomplete, High Priority, etc
 * Ability to star/favorite or follow projects
+* Autocomplete when adding usernames to authorize access to projects
 
 **Chatroom**
 * *Timestamp on messages in chat* ✅
 * Ability to make rooms private/team members only
+* Autocomplete when adding usernames to authorize access to chatrooms
 * Functionality to add images, code blocks, emojis, etc in messages
 * Set messages panel to fixed height and scroll
 
