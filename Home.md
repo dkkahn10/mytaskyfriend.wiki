@@ -38,7 +38,7 @@ Welcome to the mytaskyfriend wiki page!
 * Connect to other social media platforms with ability to share items
 * Index page?
 
-**Complete! ✅**
+## ✅ Completed! 
 * ~~Prevent re-ordering of projects/tasks when editing~~
 * ~~Timestamp on messages in chat~~
 * ~~implement Carrierwave~~
